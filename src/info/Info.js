@@ -1,4 +1,4 @@
-import self from "../img/self.png"
+import self from "../img/self.jpeg"
 import qforge from "../img/qforge.png"
 import iema from "../img/iema.png"
 import smart from "../img/switch.png"
