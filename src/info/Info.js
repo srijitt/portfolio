@@ -23,15 +23,15 @@ export const info = {
     miniBio: [
         {
             emoji: '🌎',
-            text: 'based in kolkata'
+            text: 'based out of India'
         },
         {
             emoji: "💼",
-            text: "previously interned at IBM Research and IEMA r&d"
+            text: "engineering@infosys; previously was at ibm"
         },
         {
             emoji: '☕',
-            text: 'keywords: software, ai, post-quantum cryptography, fullstack, quantum safe'
+            text: 'keywords: software, agents, mcp, microservices, databases, cloud, system design'
         },
         {
             emoji: "📧",
@@ -56,11 +56,11 @@ export const info = {
         }
 
     ],
-    bio: "Hey! I'm Srijit — a software engineer who loves building apps, playing with AI, and post-quantum cryptography. I've interned at IBM, shipped real projects, and I'm always up for a new challenge (or a good tech meme).",
+    bio: "Hey! I'm Srijit - am a polyglot, with a strength in the ability to learn quickly, helps me sustain in different agile and scrum environments, a software engineer who loves building and studying production systems. I've shipped real projects, solved challenges within teams, and I'm always up for a new challenge (or a good meme).",
     skills:
         {
-            proficientWith: ['agile', 'react', 'react native', 'git', 'github', 'flask', 'express', 'tailwindcss', 'figma', 'prompt engineering', 'web development', 'mobile development'],
-            exposedTo: ['nodejs', 'python', 'java', 'aws', 'mongodb', 'mysql', 'cryptography']
+            proficientWith: ['agile', 'react', 'springboot', 'git', 'github', 'kafka', 'express', 'databases', 'liquibase', 'prompt engineering'],
+            exposedTo: ['nodejs', 'python', 'java', 'aws', 'mongodb', 'mysql', 'postgresql', 'docker', 'kubernetes', 'redis', 'rabbitmq', 'cassandra', 'elasticsearch']
         }
     ,
     hobbies: [
